@@ -463,7 +463,7 @@ contract PricingLogic is UniswapV2PricingModuleTest {
         uint256 token0Fee = (reserve0 - reserve0Last) / 6; // a sixth of all fees go to the Uniswap treasury when fees are enabled
         uint256 token1Fee = (reserve1 - reserve1Last) / 6;
 
-        uint256 token0AmountExpected = uint256(liquidityAmount) * (reserve0 - token0Fee) / totalSupply; // substract the fees to the treasury from the reserves
+        uint256 token0AmountExpected = uint256(liquidityAmount) * (reserve0 - token0Fee) / totalSupply; // subtract the fees to the treasury from the reserves
         uint256 token1AmountExpected = uint256(liquidityAmount) * (reserve1 - token1Fee) / totalSupply;
 
         uint256 kLast = uint256(reserve0Last) * reserve1Last;
